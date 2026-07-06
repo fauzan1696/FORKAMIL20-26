@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>GOLDEN TWENTY — Happy Birthday Kamil</title>
+<meta name="description" content="Golden Twenty — a luxury cinematic birthday celebration for Kamil's 20th birthday, 11 July 2026.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient background scenes -->
+  <div id="scene-layers">
+    <div class="scene scene-ballroom active"></div>
+    <div class="scene scene-palace"></div>
+    <div class="scene scene-rooftop"></div>
+    <div class="scene scene-skyline"></div>
+    <div class="scene scene-galaxy"></div>
+    <div class="scene scene-abstract"></div>
+    <div class="scene scene-crystal"></div>
+    <div class="scene scene-aurora"></div>
+    <div class="scene scene-tunnel"></div>
+    <div class="scene scene-universe"></div>
+  </div>
+
+  <!-- Particle engine canvas (fireworks, confetti, dust, embers, ribbons, etc.) -->
+  <canvas id="particle-canvas"></canvas>
+  <div id="vignette"></div>
+  <div id="grain"></div>
+
+  <!-- Custom luxury cursor -->
+  <canvas id="cursor-canvas"></canvas>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ============ CINEMATIC INTRO ============ -->
+  <div id="intro">
+    <div id="enter-gate"><span>Enter the Celebration</span></div>
+    <div id="intro-text"></div>
+    <div id="countdown"></div>
+  </div>
+
+  <!-- ============ SPECIAL MOMENT BANNER ============ -->
+  <div id="special-banner"></div>
+
+  <!-- ============ MAIN EXPERIENCE ============ -->
+  <div id="app">
+    <section class="hero">
+      <div class="eyebrow">An Exclusive Celebration</div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="line">HAPPY BIRTHDAY</span>
+        <span class="line">KAMIL</span>
+      </h1>
+      <p class="hero-sub">Twenty Years of Greatness</p>
+      <p class="hero-date">11 · July · 2026</p>
+      <button class="btn-lux" id="start-btn">Start The Celebration</button>
+      <div class="scroll-cue">Golden Twenty</div>
+    </section>
+  </div>
+
+  <!-- ============ LYRICS ============ -->
+  <div id="lyrics-panel">
+    <div id="lyrics-track"></div>
+  </div>
+
+  <!-- ============ MUSIC PLAYER ============ -->
+  <div id="player" class="glass">
+    <div class="album-art" id="album-art"></div>
+    <div class="player-mid">
+      <div class="track-title">Golden Twenty</div>
+      <div class="track-artist">Kamil's Birthday Anthem</div>
+      <div class="seek-row">
+        <span class="time" id="time-current">0:00</span>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1">
+        <span class="time" id="time-duration">0:00</span>
+      </div>
+    </div>
+    <canvas id="viz-canvas" width="74" height="44"></canvas>
+    <div class="player-controls">
+      <button id="prev-btn" title="Replay from start" aria-label="Previous">⏮</button>
+      <button id="play-btn" class="play-btn" title="Play/Pause" aria-label="Play">▶</button>
+      <button id="next-btn" title="Jump to chorus" aria-label="Next">⏭</button>
+    </div>
+    <div class="volume-row">
+      <button id="mute-btn" title="Mute" aria-label="Mute">🔊</button>
+      <input type="range" id="volume" min="0" max="1" value="0.85" step="0.01">
+    </div>
+  </div>
+
+  <audio id="audio" src="music/birthday.mp3" preload="auto" crossorigin="anonymous"></audio>
+
+  <!-- ============ ENDING ============ -->
+  <div id="ending">
+    <div class="ending-line" id="end-line-1">HAPPY BIRTHDAY</div>
+    <div class="ending-line" id="end-line-2">KAMIL</div>
+    <div class="ending-line" id="end-line-3">20 YEARS OLD</div>
+    <div class="ending-final" id="end-line-4">Thank You For Celebrating With Me</div>
+    <div class="ending-final" id="end-line-5">✨ THE END ✨</div>
+    <button class="btn-lux replay-btn" id="replay-btn">Relive The Night</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
